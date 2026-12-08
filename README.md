@@ -16,7 +16,7 @@ Each file in [`entries/`](entries) is one entry in the Hub's running changelog. 
 5. Choose **Commit changes…**, keep **Commit directly to the `main` branch**, and commit.
 6. Open the **Actions** tab. A green check means the entry is live: in the Hub within about 2–3 minutes, and on contentor.com once its cache refreshes. A red cross means **nothing was published**; open the run to see why, fix the file and commit again. GitHub also emails you when a run fails.
 
-To change an entry, open it, click the pencil, edit and commit. To remove one, open it and choose **Delete file**. Don't rename a published entry: the file name is its ID, and a new name brings back the "unread" dot for everyone.
+To change an entry, open it, click the pencil, edit and commit. Contentor admins can also click **Edit in GitHub** next to an entry in the Hub's drawer, which opens that file in the editor. To remove one, open it and choose **Delete file**. Don't rename a published entry: the file name is its ID, and a new name brings back the "unread" dot for everyone.
 
 ## Format
 
