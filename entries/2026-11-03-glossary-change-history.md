@@ -3,6 +3,8 @@ date: 2026-11-03
 ---
 
 # en: See who changed what in your glossaries
+<img width="697" height="214" alt="image" src="https://github.com/user-attachments/assets/5e433499-d060-4576-a0ae-fe3ae91fc863" />
+
 
 Every edit to a glossary or a do-not-translate list is now saved. Click **Change history** on the **Glossaries** page, or inside an open list, to see:
 
